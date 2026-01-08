@@ -1,3 +1,3 @@
 Mi barra lateral
 
-[Este es mi enlace](El-Patrón-de-Creación-de-Meta‐Lenguaje)
+* [Creación de Meta‐Lenguaje](El-Patrón-de-Creación-de-Meta‐Lenguaje)
